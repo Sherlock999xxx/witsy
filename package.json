@@ -192,7 +192,7 @@
     "sweetalert2": "^11.23.0",
     "terminal-kit": "^3.1.2",
     "update-electron-app": "^3.1.1",
-    "uuid": "^11.1.0",
+    "uuid": "^14.0.0",
     "vectra": "^0.11.1",
     "vega": "^6.1.2",
     "vue": "^3.5.25",
